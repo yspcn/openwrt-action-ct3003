@@ -26,3 +26,6 @@ sed -i '/\/etc\/init\.d\/tailscale/d;/\/etc\/config\/tailscale/d;' feeds/package
 # git clone https://github.com/asvow/luci-app-tailscale package/luci-app-tailscale
 git clone --depth=1 -b master https://github.com/destan19/OpenAppFilter package/OpenAppFilter
 git clone --depth=1 -b main https://github.com/liudf0716/luci-app-xfrpc package/luci-app-xfrpc
+
+#rust
+sed -i 's/--set=llvm.download-ci-llvm=true/--set=llvm.download-ci-llvm=false/g' ./feeds/packages/lang/rust/Makefile
